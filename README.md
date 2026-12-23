@@ -1,14 +1,18 @@
+<!-- PORTFOLIO_VISUAL_START -->
 <p align="center">
-  <img src="assets/spectral-product-generation-banner.png" alt="Spectral Product Generation cover showing event data transformed into X-ray spectral products" width="100%">
+  <img src="assets/portfolio-header.gif" width="960" alt="Spectral Product Generation · Generate spectra, backgrounds, responses, and grouped products.">
 </p>
+<!-- PORTFOLIO_VISUAL_END -->
 
 # Spectral Product Generation
+
+[Spectral Product Generation cover showing event data transformed into X-ray spectral products](assets/spectral-product-generation-banner.png)
 
 ### Concurrent, GTI-aware production of X-ray spectra and response products
 
 [![Quality checks](https://github.com/varunastronomy/spectral-product-generation/actions/workflows/quality-checks.yml/badge.svg)](https://github.com/varunastronomy/spectral-product-generation/actions/workflows/quality-checks.yml)
-[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![Pipeline stage](https://img.shields.io/badge/Portfolio%20workflow-Stage%202-7C3AED)](https://github.com/varunastronomy/varun-custom-nicer-pipeline)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-177E78?logo=python&logoColor=white)](https://www.python.org/)
+[![Pipeline stage](https://img.shields.io/badge/Portfolio%20workflow-Stage%202-177E78)](https://github.com/varunastronomy/varun-custom-nicer-pipeline)
 
 Spectral Product Generation is the second stage of M. Varun's public X-ray analysis workflow. It consumes calibrated and screened observation products, optionally applies observation-specific GTIs, runs the external spectral-product task concurrently across selected observations, and organizes newly generated files into dedicated `spectra/` directories.
 
